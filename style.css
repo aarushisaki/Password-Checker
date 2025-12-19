@@ -1,0 +1,46 @@
+.container{
+    width: 500px;   
+    height: 500px;    
+    background: #1F2A44;
+    margin: auto;
+    text-align: center;
+    border-radius: 10px;
+    color: #ffffff;
+    box-shadow: inset;
+}
+.container h2{
+    padding-top: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    text-align: center;
+}
+#password{
+    width: 80%;
+    height: 40px;
+    margin-top: 50px;
+    border-radius: 5px;
+    border: none;
+    font-size: 18px;
+    padding-left: 10px;
+}
+#message{
+    margin-top: 20px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#strength{
+    font-weight: bold;
+}
+#strength.weak{
+    color: red;
+}
+#strength.medium{
+    color: orange;
+}
+#strength.strong{
+    color: green;
+}
+.container input:focus{
+    outline: none;
+    box-shadow: 0 0 5px #719ECE;
+}
